@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 0 10px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.field {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+input, select, textarea, button {
+  padding: 6px;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+.invalid {
+  border: 1px solid red;
+}
+
+#formMessage {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.success {
+  color: green;
+}
+
+.failure {
+  color: red;
+}
+
+@media (max-width: 480px) {
+  body {
+    max-width: 100%;
+  }
+}
